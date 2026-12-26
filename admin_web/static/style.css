@@ -1,0 +1,344 @@
+/* C-booth Staff Manager: local snapshot of staff_tokens.json and shared styles. */
+.management-app.manager-app {
+    --manager-sidebar-bg: #1B2B4B;
+    --manager-sidebar-text: #F5F8FF;
+    --manager-sidebar-muted: #CBD8F0;
+    --manager-sidebar-active: #2C61BF;
+    --manager-sidebar-footer: #354869;
+    --manager-soft-bg: #F2F6FF;
+    --manager-table-header: #EAF1FF;
+    --manager-table-hover: #F2F6FF;
+    --manager-table-stripe: #FAFCFF;
+    --manager-radius: 14px;
+    --manager-control-radius: 8px;
+    --manager-font: "Inter", "Segoe UI", sans-serif;
+    --manager-font-sm: 14px;
+    --manager-font-md: 16px;
+    --manager-shadow: 0 4px 20px #172E6512;
+    --accent: #176BFF;
+    --manager-chart: #176BFF;
+    --manager-chart-grid: #E7EBF2;
+    --border: #E7EBF2;
+    --manager-bg: #F7F9FF;
+    --manager-text: #2D3D59;
+    --manager-heading: #17213C;
+    --manager-soft: #E7F0FF;
+    --manager-surface: #FFFFFF;
+    --manager-raised: #F8FAFC;
+    --manager-muted: #52627D;
+    --manager-action: #176BFF;
+    --manager-action-hover: #1057D8;
+    --manager-active-text: #174CB5;
+    --manager-inverse: #FFFFFF;
+    --manager-disabled-text: #526078;
+    --manager-disabled-bg: #E7EBF2;
+    --manager-danger: #B91C1C;
+    --manager-danger-bg: #FEE2E2;
+    --manager-success: #047857;
+    --manager-success-bg: #DDF8ED;
+    --manager-info: #3B82F6;
+    --manager-info-bg: #E0EFFF;
+    --manager-warning: #92400E;
+    --manager-warning-bg: #FFF1D9;
+    --manager-sidebar-width: 252px;
+    --manager-content-padding: 24px;
+}
+.kpi:nth-child(1) { --kpi-bg: #EDF5FF; --kpi-border: #D2E3FE; --kpi-icon-bg: #CDE3FF; --kpi-icon: #1164E5; }
+.kpi:nth-child(2) { --kpi-bg: #EBFBF1; --kpi-border: #CDEEDB; --kpi-icon-bg: #D1F5DF; --kpi-icon: #138847; }
+.kpi:nth-child(3) { --kpi-bg: #F4F0FF; --kpi-border: #E3D9FF; --kpi-icon-bg: #E5DBFF; --kpi-icon: #7449DB; }
+.kpi:nth-child(4) { --kpi-bg: #FFF4E8; --kpi-border: #F6E3CB; --kpi-icon-bg: #FFE7CE; --kpi-icon: #C67012; }
+.management-body { margin: 0; background: #f8fafc; color: #0f172a; font: 14px/1.5 Inter, "Segoe UI", sans-serif; }
+.management-app { --accent: #4f46e5; --border: #e2e8f0; min-height: 100dvh; }
+.management-app * { box-sizing: border-box; }
+.management-app button, .management-app input, .management-app select { font: inherit; min-height: 44px; border-radius: 8px; border: 1px solid var(--border); padding: 10px 14px; background: #fff; color: #0f172a; }
+.management-app button, .management-app summary { cursor: pointer; }
+.management-app button:disabled { opacity: .55; cursor: wait; }
+.management-app :focus-visible { outline: 3px solid #818cf8; outline-offset: 3px; }
+.management-app a { color: var(--accent); text-decoration: none; }
+.management-app a:hover { text-decoration: underline; }
+.management-app .primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.management-app aside { position: fixed; inset: 0 auto 0 0; width: 224px; padding: 24px 16px; background: #fff; border-right: 1px solid var(--border); display: flex; flex-direction: column; gap: 32px; z-index: 20; }
+.management-app .brand { display: flex; align-items: center; gap: 10px; color: #0f172a; font-size: 17px; font-weight: 650; }
+.management-app .brand img { width: 42px; height: 42px; object-fit: contain; }
+.management-app small { display: block; color: #64748b; font-size: 11px; font-weight: 400; }
+.management-app nav { display: grid; gap: 8px; }
+.management-app nav a { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 10px 12px; color: #475569; border-radius: 8px; }
+.management-app nav a[aria-current] { background: #eef2ff; color: #4338ca; font-weight: 600; }
+.management-app nav span { width: 20px; font-size: 20px; text-align: center; }
+.management-app aside > button { margin-top: auto; }
+.management-app #content { margin-left: 224px; padding: 32px; max-width: 1900px; }
+.management-app header, .management-app .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.management-app h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+.management-app h2 { font-size: 17px; margin: 0 0 16px; }
+.management-app p { color: #475569; margin: 6px 0 16px; }
+.management-app #updated { font-size: 12px; white-space: nowrap; }
+.management-app form { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 16px; }
+.management-app label { display: grid; gap: 6px; color: #475569; }
+.management-app [hidden] { display: none !important; }
+.management-app #section { display: grid; gap: 24px; }
+.management-app .panel { padding: 24px; background: #fff; border: 1px solid var(--border); border-radius: 12px; min-width: 0; }
+.management-app .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.management-app .kpi h2 { font-size: 14px; font-weight: 500; color: #475569; }
+.management-app .kpi strong { display: block; font-size: clamp(20px, 2vw, 30px); line-height: 1.3; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.management-app .kpi p { font-size: 12px; margin: 12px 0 0; }
+.management-app .empty { display: grid; place-items: center; min-height: 220px; text-align: center; color: #64748b; }
+.management-app .table-scroll { overflow-x: auto; }
+.management-app table { border-collapse: collapse; width: 100%; text-align: left; }
+.management-app th { font-weight: 600; font-size: 12px; background: #f8fafc; color: #475569; }
+.management-app th, .management-app td { padding: 14px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; min-width: 110px; }
+.management-app td { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; max-width: 300px; }
+.management-app td a { display: inline-flex; align-items: center; min-height: 44px; }
+.management-app .number { text-align: right; white-space: nowrap; }
+.management-app .badge { display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12px; white-space: nowrap; }
+.management-app dialog { width: min(90vw, 620px); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+.management-app dialog::backdrop { background: #0f172a66; }
+.management-app .mobile-menu, .management-app .swipe-hint { display: none; }
+.management-app.login-page { display: grid; place-items: center; padding: 20px; }
+.management-app .login-card { width: min(100%, 420px); display: grid; gap: 16px; }
+.management-app .login-card img { width: 120px; height: 100px; object-fit: contain; margin: auto; }
+.management-app .login-card h1 { font-size: 24px; }
+@media (max-width: 1199px) {
+  .management-app .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .management-app aside { transform: translateX(-100%); transition: transform .15s ease; }
+  .drawer-open .management-app aside { transform: translateX(0); }
+  .management-app #content { margin-left: 0; padding: 24px; }
+  .management-app .mobile-menu { display: inline-flex; margin: 16px 24px 0; }
+  .management-app .drawer-shade { position: fixed; inset: 0; background: #0f172a66; z-index: 19; }
+}
+@media (max-width: 767px) {
+  .management-app #content { padding: 16px; }
+  .management-app header { align-items: flex-start; flex-direction: column; }
+  .management-app h1 { font-size: 24px; }
+  .management-app .panel { padding: 16px; }
+  .management-app form > label, .management-app form > button, .management-app #custom-range > label { width: 100%; }
+  .management-app input, .management-app select { width: 100%; min-width: 0; }
+  .management-app .kpi strong { font-size: 23px; }
+  .management-app .swipe-hint { display: block; font-size: 12px; }
+}
+@media (max-width: 380px) { .management-app .kpis { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .management-app * { animation: none !important; transition: none !important; } }
+.manager-app .staff-icon { display:inline-block; width:22px; height:22px; flex:0 0 auto; vertical-align:middle; }
+.manager-app aside .brand, .manager-app aside .brand small { color:var(--manager-sidebar-text); }
+.manager-app aside .brand { font-size:20px; }
+.manager-app aside .brand small { color:var(--manager-sidebar-muted); font-size:14px; }
+.manager-app aside { overflow-y:auto; gap:24px; }
+.manager-app aside .brand img { width:46px; height:46px; padding:3px; background:var(--manager-surface); border-radius:10px; }
+.manager-app aside nav a { gap:12px; border-radius:10px; min-height:46px; }
+.manager-app aside nav a:hover { background:var(--manager-sidebar-footer); text-decoration:none; }
+.manager-app aside nav a[aria-current] { background:var(--manager-sidebar-active); box-shadow:0 3px 12px var(--manager-sidebar-footer); }
+.manager-app aside > button { background:var(--manager-sidebar-footer); color:var(--manager-sidebar-text); border-color:var(--manager-sidebar-footer); font-weight:600; }
+.manager-app button { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:var(--manager-control-radius); font-weight:600; }
+.manager-app h2 { font-size:20px; line-height:1.4; }
+.manager-app #content > header h1 { display:flex; align-items:center; gap:16px; font-weight:750; }
+.manager-app #content > header h1::before { content:""; width:5px; height:28px; background:var(--manager-action); border-radius:3px; flex-shrink:0; }
+.manager-app label { font-size:var(--manager-font-sm); font-weight:600; }
+.manager-app select, .manager-app input, .manager-app textarea { border-radius:var(--manager-control-radius); border-color:var(--border); }
+.manager-app td, .manager-app th { font-size:var(--manager-font-sm); }
+.manager-app .panel table tbody tr:nth-child(even) { background:var(--manager-table-stripe); }
+.manager-app .panel table tbody tr:hover { background:var(--manager-table-hover); }
+.manager-app .badge { display:inline-flex; align-items:center; gap:5px; max-width:100%; font-size:13px; font-weight:600; }
+.manager-app .badge .staff-icon { width:15px; height:15px; }
+.manager-app .panel.kpi { display:flex; align-items:center; gap:16px; padding:20px; background:var(--kpi-bg); border-color:var(--kpi-border); }
+.manager-app .kpi-icon { display:grid; place-items:center; width:56px; height:56px; border-radius:16px; flex:0 0 auto; }
+.manager-app .kpi-icon { background:var(--kpi-icon-bg); color:var(--kpi-icon); }
+.manager-app .kpi-icon .staff-icon { width:30px; height:30px; }
+.manager-app .kpi-copy { min-width:0; }
+.manager-app .kpi h2 { color:var(--manager-heading); font-size:14px; font-weight:600; margin:0 0 6px; }
+.manager-app .section-title { display:flex; gap:12px; align-items:center; }
+.manager-app .panel, .manager-app .table-scroll, .manager-app #section, .manager-app #content { min-width:0; }
+.manager-app .table-scroll { max-width:100%; }
+@media (max-width:767px) {
+  .manager-app .panel.kpi { gap:10px; padding:16px; }
+  .manager-app .kpi-icon { width:40px; height:40px; border-radius:12px; }
+  .manager-app .kpi-icon .staff-icon { width:24px; height:24px; }
+  .manager-app .kpi strong { font-size:20px; }
+  .manager-app .section-heading { flex-wrap:wrap; }
+  .manager-app #content > header > label { width:100%; }
+}
+.manager-app .badge { font-weight:600; line-height:1.5; border:1px solid transparent; }
+.manager-app .badge.success { color:var(--manager-success); background:var(--manager-success-bg); }
+.manager-app .badge.info { color:var(--manager-heading); background:var(--manager-info-bg); border-color:var(--manager-info); }
+.manager-app .badge.warning { color:var(--manager-warning); background:var(--manager-warning-bg); }
+.manager-app .badge.error { color:var(--manager-danger); background:var(--manager-danger-bg); }
+.manager-app .badge.neutral { color:var(--manager-muted); background:var(--manager-raised); border-color:var(--border); }
+.manager-app .status-details { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.manager-app {
+  background: var(--manager-bg);
+  color: var(--manager-text);
+}
+.manager-app h1,
+.manager-app h2,
+.manager-app .brand {
+  color: var(--manager-heading);
+}
+.manager-app .panel {
+  background: var(--manager-surface);
+  border-color: var(--border);
+  border-radius: var(--manager-radius);
+  box-shadow: var(--manager-shadow);
+}
+.manager-app aside {
+  background: var(--manager-sidebar-bg);
+  color: var(--manager-sidebar-text);
+  border-color: var(--manager-sidebar-footer);
+}
+.manager-app nav a {
+  color: var(--manager-sidebar-text);
+  font-weight: 600;
+}
+.manager-app nav a[aria-current] {
+  background: var(--manager-sidebar-active);
+  color: var(--manager-sidebar-text);
+}
+.manager-app p,
+.manager-app label,
+.manager-app small {
+  color: var(--manager-muted);
+}
+.manager-app th {
+  background: var(--manager-table-header);
+  color: var(--manager-heading);
+}
+.manager-app .brand {
+  display: flex;
+  align-items: center;
+}
+.manager-app .login-password {
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+}
+.manager-app .login-password input {
+  flex: 1;
+  min-width: 0;
+}
+.manager-app .login-password button {
+  flex-shrink: 0;
+}
+.manager-app .login-caps-lock {
+  color: var(--manager-heading);
+}
+.manager-app {
+  font-family: var(--manager-font);
+  font-size: var(--manager-font-md);
+  line-height: 1.55;
+}
+.manager-app aside {
+  width: var(--manager-sidebar-width);
+}
+.manager-app #content {
+  margin-left: var(--manager-sidebar-width);
+  padding: var(--manager-content-padding);
+}
+.manager-app .primary {
+  background: var(--manager-action);
+  border-color: var(--manager-action);
+  color: var(--manager-inverse);
+  font-weight: 600;
+}
+.manager-app .primary:hover {
+  background: var(--manager-action-hover);
+}
+.manager-app nav a[aria-current] {
+  color: var(--manager-sidebar-text);
+}
+.manager-app input,
+.manager-app select {
+  background: var(--manager-surface);
+  color: var(--manager-heading);
+  width: 100%;
+  min-width: 0;
+}
+.manager-app input::placeholder {
+  color: var(--manager-muted);
+  opacity: 1;
+}
+.manager-app small {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.manager-app button:disabled {
+  opacity: 1;
+  color: var(--manager-disabled-text);
+  background: var(--manager-disabled-bg);
+  border-color: var(--border);
+  cursor: default;
+}
+.manager-app :focus-visible {
+  outline: 2px solid var(--manager-action);
+  outline-offset: 3px;
+}
+
+/* EventPhotobooth uses the single-booth subset of the Staff Manager. */
+[hidden] { display: none !important }
+.management-app .logo { width: 46px; height: 46px; display: grid; flex: none; place-items: center; background: var(--manager-surface); color: var(--accent); border-radius: 12px }
+.manager-app .brand .logo svg { width: 30px; height: 30px }
+.manager-app aside .brand { font-size: 17px }
+.brand span { overflow-wrap: anywhere; min-width: 0 }
+.manager-app .login-card { padding: 36px; width: min(100%,430px); align-items: stretch; grid-template-columns: minmax(0,1fr) }
+.manager-app .login-card .logo { margin: 0 auto 6px; width: 76px; height: 76px; background: var(--manager-soft); border-radius: 22px }
+.manager-app .login-card svg { width: 44px; height: 44px }
+.manager-app .login-card h1,.manager-app .login-card p { text-align: center; margin: 0 }
+.manager-app .login-card p { margin: -12px 0 8px }
+.manager-app .login-card button.primary { min-height: 48px }
+.manager-app .login-card label { min-width: 0 }
+#login-error { color: var(--manager-danger); font-size: var(--manager-font-sm) }
+#login-error:empty, #notice:empty { display: none }
+#notice { background: var(--manager-info-bg); border-radius: var(--manager-control-radius); padding: 12px 16px; margin-bottom: 16px }
+#notice.error { background: var(--manager-danger-bg); color: var(--manager-danger) }
+.manager-app .actions,.manager-app .pager { display:flex; gap:12px; align-items:center; flex-wrap:wrap }
+.manager-app #content > header { margin-bottom: 24px }
+.manager-app #content > header h1,.manager-app .section-heading h2 { margin:0 }
+.manager-app .section-heading { margin-bottom: 16px; flex-wrap:wrap }
+.manager-app .section-title .staff-icon { color:var(--accent) }
+#overview { display:grid; gap:24px; min-width:0 }
+#devices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+.device { display:flex; flex-direction:column; align-items:start; gap:6px; background:var(--manager-raised); border:1px solid var(--border); border-radius:12px; padding:16px; overflow-wrap:anywhere }
+.manager-app .device b { font-size:var(--manager-font-sm); color:var(--manager-heading) }
+.manager-app .kpi strong { font-size:28px }
+.manager-app #search { width:min(100%,300px) }
+.manager-app .pager { justify-content: end; margin-top: 18px; font-size:14px }
+.manager-app .empty { min-height:150px; font-size:14px }
+.manager-app td button { min-height:36px; padding:6px 12px }
+.manager-app .table-scroll { border-radius:10px }
+.manager-app .badge { white-space:normal }
+.gallery { display:grid; gap:16px; grid-template-columns: repeat(auto-fill,minmax(min(184px,100%),1fr)) }
+.gallery img { width:100%; height:204px; object-fit:contain; background:var(--manager-raised); border-radius:8px }
+.manager-app .gallery a,.manager-app .gallery button { display:grid; gap:8px; min-width:0; font-size:14px; padding:10px; text-align:left; justify-content:stretch; border:1px solid var(--border); border-radius:10px }
+.manager-app .gallery :is(a,button):hover { background:var(--manager-soft-bg); border-color:var(--accent) }
+.manager-app dialog { width:min(96vw,1000px); max-height:90dvh; color:var(--manager-heading) }
+#album h3 { margin-bottom:12px; font-size:16px }
+#config-form { display:grid; align-items:stretch; gap:20px }
+#fields { display:grid; gap:12px }
+.manager-app #fields .clear-event { color:var(--manager-danger); border-color:currentColor; justify-self:start }
+details { border:1px solid var(--border); border-radius:10px; overflow:hidden }
+summary { color:var(--manager-heading); padding:14px 16px; font-weight:600; background:var(--manager-raised) }
+details[open] summary { color:var(--manager-active-text); background:var(--manager-soft-bg) }
+.settings-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr)); gap:16px; padding:16px; align-items:end }
+.settings-fields label { min-width:0 }
+.event-suggestions { grid-column:1/-1; display:grid; max-height:220px; overflow-y:auto; border:1px solid var(--border); border-radius:10px }
+.manager-app .event-suggestions button { justify-content:flex-start; text-align:left; overflow-wrap:anywhere; border:0; border-radius:0; min-height:44px }
+.manager-app .event-suggestions button:is(:hover,:focus) { background:var(--manager-soft-bg); color:var(--manager-active-text) }
+.manager-app .settings-fields :is(input,select) { height:46px; font-weight:400; font-size:15px }
+#config-form .actions { position:sticky; bottom:0; background:var(--manager-surface); padding:14px 0 }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:70dvh; overflow:auto; font:14px/1.6 Consolas,monospace; background:var(--manager-raised); padding:16px; border-radius:10px }
+.manager-app button:not(.primary):enabled:hover { color:var(--manager-active-text); border-color:var(--accent) }
+@media(max-width:1199px){
+  .manager-app #content { margin-left:0 }
+  .manager-app aside { visibility:hidden }
+  .drawer-open .manager-app aside { visibility:visible }
+}
+@media(max-width:767px){
+  .manager-app #content { padding:16px }
+  .manager-app .mobile-menu { margin-left:16px }
+  #devices { grid-template-columns:1fr; gap:10px }
+  .manager-app .login-card { padding:24px }
+  .manager-app .kpi-icon { width:32px; height:32px; border-radius:9px }
+  .manager-app .panel.kpi { padding:12px; gap:8px }
+  .manager-app .kpi h2 { font-size:13px }
+  .manager-app .kpi strong { font-size:21px }
+  .manager-app .actions { justify-content: space-between; width:100% }
+  .manager-app #config-form .actions { position:static }
+  .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+  .gallery img { height:142px }
+}

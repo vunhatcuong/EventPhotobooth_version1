@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EventPhotobooth · Quản lý</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="management-body">
+  <main class="management-app manager-app login-page" id="entry">
+    <form class="panel login-card" id="login">
+      <div class="logo" data-icon="sessions"></div>
+      <h1>EventPhotobooth</h1>
+      <p>Đăng nhập quản lý</p>
+      <label>Tài khoản
+        <input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" value="admin" required autofocus>
+      </label>
+      <label>Mật khẩu
+        <span class="login-password">
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <button id="toggle" type="button" aria-controls="password" aria-pressed="false">Hiện</button>
+        </span>
+      </label>
+      <small class="login-caps-lock" id="caps" hidden>Caps Lock đang bật.</small>
+      <div id="login-error" role="alert"></div>
+      <button class="primary" type="submit">Đăng nhập</button>
+    </form>
+  </main>
+  <div class="management-app manager-app" id="panel" hidden>
+    <button class="mobile-menu" id="menu" aria-controls="sidebar" aria-expanded="false" data-icon="list">Danh mục</button>
+    <div class="drawer-shade" hidden></div>
+    <aside id="sidebar">
+      <div class="brand"><div class="logo" data-icon="sessions"></div><span>EventPhotobooth<small id="event"></small></span></div>
+      <nav aria-label="Quản lý">
+        <a href="#overview" data-icon="overview">Tổng quan</a>
+        <a href="#sessions" data-icon="sessions">Phiên chụp</a>
+        <a href="#photos" data-icon="photos">Thư viện ảnh</a>
+        <a href="#prints" data-icon="prints">Hàng đợi in</a>
+        <a href="#settings" data-icon="settings">Cài đặt</a>
+        <a href="#logs" data-icon="list">Nhật ký</a>
+      </nav>
+    </aside>
+    <main id="content">
+      <header>
+        <h1></h1>
+        <div class="actions"><small id="updated"></small><button id="reload" data-icon="refresh">Làm mới</button></div>
+      </header>
+      <div id="notice" role="status"></div>
+      <div id="section">
+        <div id="overview" hidden>
+          <div class="kpis"></div>
+          <section class="panel">
+            <h2 class="section-title" data-icon="booths">Trạng thái thiết bị</h2>
+            <div id="devices"></div>
+          </section>
+        </div>
+        <section class="panel" id="records" hidden>
+          <div class="section-heading">
+            <h2 class="section-title" data-icon="list" id="records-title"><span></span></h2>
+            <a href="#sessions" id="all">Xem tất cả →</a>
+            <input id="search" type="search" placeholder="Tìm mã phiên hoặc tên khung" aria-label="Tìm phiên chụp" hidden>
+          </div>
+          <div id="results"></div>
+          <div class="pager" hidden><button id="prev">Trước</button><span></span><button id="next">Sau</button></div>
+        </section>
+        <section id="settings" class="panel" hidden>
+          <h2 class="section-title" data-icon="settings">Cấu hình sự kiện</h2>
+          <form id="config-form">
+            <div id="fields"></div>
+            <div class="actions"><button id="save" class="primary">Lưu cấu hình</button><button type="button" id="reset">Bỏ thay đổi</button></div>
+          </form>
+        </section>
+        <section class="panel" id="logs" hidden>
+          <h2 class="section-title" data-icon="list">Nhật ký ứng dụng</h2>
+          <pre></pre>
+        </section>
+      </div>
+    </main>
+    <dialog aria-labelledby="album-title">
+      <div class="section-heading">
+        <h2 id="album-title"></h2>
+        <button data-icon="close" aria-label="Đóng" id="close"></button>
+      </div>
+      <div id="album"></div>
+    </dialog>
+  </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "event": {
+    "name": "Event_001"
+  },
+  "ui": {
+    "theme": "retro_theme",
+    "fullscreen": true,
+    "icon_path": "config/icon.ico"
+  },
+  "idle": {
+    "enabled": true,
+    "timeout_seconds": 30,
+    "video_path": "config/video_waiting.mp4",
+    "loop": true,
+    "volume": 0.5
+  },
+  "camera": {
+    "type": "webcam",
+    "device_index": 0,
+    "capture_timeout_seconds": 15
+  },
+  "capture": {
+    "countdown_seconds": 3,
+    "touch_enabled": true,
+    "remote_enabled": true,
+    "keyboard_key": "Space",
+    "retake_enabled": true,
+    "retake_mode": "full_session"
+  },
+  "template": {
+    "directory": "templates",
+    "alpha_threshold": 16,
+    "min_slot_area_ratio": 0.01,
+    "row_tolerance_ratio": 0.03
+  },
+  "printing": {
+    "mode": "mock",
+    "printer_name": "Epson L8050",
+    "paper_size": "A5",
+    "dpi": 300,
+    "copies": 1,
+    "offset_x_mm": 0.0,
+    "offset_y_mm": 0.0
+  },
+  "session": {
+    "timeout_seconds": 120,
+    "thank_you_seconds": 5
+  },
+  "storage": {
+    "output_directory": "output",
+    "jpeg_quality": 95
+  },
+  "admin": {
+    "username": "admin",
+    "password": "admin",
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "license": {
+    "path": "license/license.key"
+  },
+  "logging": {
+    "path": "logs/app.log",
+    "level": "INFO"
+  }
+}
